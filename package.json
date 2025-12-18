@@ -1,0 +1,14 @@
+{
+  "name": "node-clean-architecture",
+  "author": "Vivek Malik",
+  "version": "1.0.0",
+  "description": "A clean architecture example for Node.js APIs using Express",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}
